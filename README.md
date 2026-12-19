@@ -13,6 +13,9 @@
 | [Onyx Miner](https://github.com/ilovemagicker/onyx-miner) | 瀏覽器裡的比特幣獨立挖礦示範 | [miner.onyxlab.dev](https://miner.onyxlab.dev) |
 | [Onyx Odds](https://github.com/ilovemagicker/onyx-odds) | 多選項的頻率與遺漏統計 | [onyx-odds.vercel.app](https://onyx-odds.vercel.app) |
 | [Onyx Plinko](https://github.com/ilovemagicker/onyx-plinko) | 示範籌碼、Phantom 錢包與 Phaser 盤面 | [onyx-plinko.vercel.app](https://onyx-plinko.vercel.app) |
+| [Crypto Address Checker](https://github.com/ilovemagicker/crypto-address-checker) | 檢查比特幣、以太坊與 Solana 地址的格式與校驗和，純前端 | 打開 `index.html` 即可使用 |
+| [Crypto Unit Converter](https://github.com/ilovemagicker/crypto-unit-converter) | BTC／satoshi、ETH／gwei／wei、SOL／lamports 精確單位換算，純前端 | 打開 `index.html` 即可使用 |
+| [Crypto Explorer Links](https://github.com/ilovemagicker/crypto-explorer-links) | 輸入交易哈希或地址，產生 mempool.space、Etherscan、Solscan 等區塊瀏覽器連結 | 打開 `index.html` 即可使用 |
 
 ## 其他作品
 
